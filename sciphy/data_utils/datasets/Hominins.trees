@@ -1,0 +1,26 @@
+#NEXUS
+Begin trees;
+	translate
+		2	Au_afarensis,
+		3	Au_africanus,
+		4	Au_anamensis,
+		5	Au_garhi,
+		6	Au_sediba,
+		7	Denisovan,
+		8	Georgian_H_erectus,
+		10	H_antecessor,
+		11	H_erectus,
+		13	H_floresiensis,
+		14	H_habilis,
+		15	H_heidelbergensis,
+		16	H_naledi,
+		17	H_neanderthalensis,
+		18	H_rudolfensis,
+		19	H_sapiens,
+		21	P_aethiopicus,
+		22	P_boisei,
+		23	P_robustus,
+		25	S_tchadensis;
+		tree con_50_majrule = (25:0.531533,(4:1.307604,((2:0.220743,5:1.514298):0.931628,((3:0.949831,(21:0.230149,(23:0.61907,22:0.275023):0.455941):0.900983):0.229608,(13:3.447177,((6:0.727184,14:0.368658):0.239735,(18:0.570857,(8:0.578843,(11:0.386309,(16:1.302888,(10:0.486783,((15:0.416997,7:0.608082):0.326377,(17:0.465786,19:0.554307):0.4933):0.330115):0.165859):0.304796):0.495255):0.240872):0.314353):0.521709):0.590902):0.844793):0.535902):1.758945);
+
+end;

@@ -1,0 +1,199 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>d695e9f6-f454-41c7-9761-4166cdeaff90</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>PruneToUniqueData.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>FabricTools</Name>
+    <RootNamespace>FabricTools</RootNamespace>
+    <LaunchProvider>Standard Python launcher</LaunchProvider>
+    <CommandLineArguments>./Data/Carnivores.trees ./Data/CarnivoresBlank.txt</CommandLineArguments>
+    <EnableNativeCodeDebugging>False</EnableNativeCodeDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="FabricUniversalPrior.py" />
+    <Compile Include="GetTerminalBranchLength.py" />
+    <Compile Include="PruneToUniqueData.py" />
+    <Compile Include="sciphy\consensus_tree.py" />
+    <Compile Include="sciphy\create_trees.py" />
+    <Compile Include="sciphy\data_utils\data.py" />
+    <Compile Include="sciphy\data_utils\datasets.py" />
+    <Compile Include="sciphy\data_utils\__init__.py" />
+    <Compile Include="sciphy\geo_to_kml.py" />
+    <Compile Include="sciphy\mcc_tree.py" />
+    <Compile Include="sciphy\metrics\diversification_rates.py" />
+    <Compile Include="sciphy\metrics\tree_metrics.py" />
+    <Compile Include="sciphy\metrics\__init__.py" />
+    <Compile Include="sciphy\models\binary_correlation.py" />
+    <Compile Include="sciphy\models\contrasts.py" />
+    <Compile Include="sciphy\models\contrasts_states.py" />
+    <Compile Include="sciphy\models\glm.py" />
+    <Compile Include="sciphy\models\gls.py" />
+    <Compile Include="sciphy\models\markov.py" />
+    <Compile Include="sciphy\models\markov_state.py" />
+    <Compile Include="sciphy\models\model copy.py" />
+    <Compile Include="sciphy\models\model.py" />
+    <Compile Include="sciphy\models\multistate.py" />
+    <Compile Include="sciphy\models\multistate_state.py" />
+    <Compile Include="sciphy\models\parameter.py" />
+    <Compile Include="sciphy\models\simulations.py" />
+    <Compile Include="sciphy\models\state.py" />
+    <Compile Include="sciphy\models\__init__.py" />
+    <Compile Include="sciphy\node.py" />
+    <Compile Include="sciphy\partition.py" />
+    <Compile Include="sciphy\passers\bayestaits_passer.py" />
+    <Compile Include="sciphy\passers\bayes_passer.py" />
+    <Compile Include="sciphy\passers\bayes_phylogenies_passer.py" />
+    <Compile Include="sciphy\passers\geo.py" />
+    <Compile Include="sciphy\passers\geo_passer.py" />
+    <Compile Include="sciphy\passers\map_csv.py" />
+    <Compile Include="sciphy\passers\map_fabric_master.py" />
+    <Compile Include="sciphy\passers\map_fabric_post_proccessed.py" />
+    <Compile Include="sciphy\passers\pass_bayestraits_model.py" />
+    <Compile Include="sciphy\passers\var_rates_passer.py" />
+    <Compile Include="sciphy\passers\__init__.py" />
+    <Compile Include="sciphy\pass_nexus.py" />
+    <Compile Include="sciphy\pass_phy_string.py" />
+    <Compile Include="sciphy\simulate_tree.py" />
+    <Compile Include="sciphy\tree.py" />
+    <Compile Include="sciphy\trees.py" />
+    <Compile Include="sciphy\tree_from_sets.py" />
+    <Compile Include="sciphy\utils.py" />
+    <Compile Include="sciphy\vcv.py" />
+    <Compile Include="sciphy\__init__.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="sciphy\" />
+    <Folder Include="sciphy\data_utils\" />
+    <Folder Include="sciphy\data_utils\datasets\" />
+    <Folder Include="sciphy\data_utils\__pycache__\" />
+    <Folder Include="sciphy\metrics\" />
+    <Folder Include="sciphy\metrics\__pycache__\" />
+    <Folder Include="sciphy\models\" />
+    <Folder Include="sciphy\models\__pycache__\" />
+    <Folder Include="sciphy\passers\" />
+    <Folder Include="sciphy\passers\__pycache__\" />
+    <Folder Include="sciphy\__pycache__\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="sciphy\data_utils\datasets\Arthropod.CompoundEyes.csv" />
+    <Content Include="sciphy\data_utils\datasets\Arthropod_consensus_v3.CompoundEyes.tre" />
+    <Content Include="sciphy\data_utils\datasets\Artiodactyl.trees" />
+    <Content Include="sciphy\data_utils\datasets\Artiodactyl.txt.Log.txt" />
+    <Content Include="sciphy\data_utils\datasets\BirdLarge.trees" />
+    <Content Include="sciphy\data_utils\datasets\BirdLarge.txt" />
+    <Content Include="sciphy\data_utils\datasets\Birds.tree" />
+    <Content Include="sciphy\data_utils\datasets\Carnivores-Meade-00.txt.VarRates.txt.csv" />
+    <Content Include="sciphy\data_utils\datasets\Carnivores-Meade-master.csv" />
+    <Content Include="sciphy\data_utils\datasets\Carnivores.trees" />
+    <Content Include="sciphy\data_utils\datasets\Carnivores.txt" />
+    <Content Include="sciphy\data_utils\datasets\FossilTetropod_longitude.latitude.csv" />
+    <Content Include="sciphy\data_utils\datasets\FossilTetropod_SupertreeLabeledNodes.phy" />
+    <Content Include="sciphy\data_utils\datasets\GeoOptFile.txt" />
+    <Content Include="sciphy\data_utils\datasets\HomininFeedingData.txt" />
+    <Content Include="sciphy\data_utils\datasets\Hominins.AncStates.txt" />
+    <Content Include="sciphy\data_utils\datasets\Hominins.trees" />
+    <Content Include="sciphy\data_utils\datasets\HomininsLongLat.txt" />
+    <Content Include="sciphy\data_utils\datasets\HomininTime.con.nex" />
+    <Content Include="sciphy\data_utils\datasets\HomininTime.trees" />
+    <Content Include="sciphy\data_utils\datasets\LongLat.txt.IntraNode.txt" />
+    <Content Include="sciphy\data_utils\datasets\Mammal.nex" />
+    <Content Include="sciphy\data_utils\datasets\MammalBM_log10KG_n2859.txt" />
+    <Content Include="sciphy\data_utils\datasets\Marsupials-001.txt.Log.txt" />
+    <Content Include="sciphy\data_utils\datasets\Marsupials-001.txt.VarRates.txt" />
+    <Content Include="sciphy\data_utils\datasets\Marsupials.trees" />
+    <Content Include="sciphy\data_utils\datasets\Plant_GenomeDownSizing.Data.csv" />
+    <Content Include="sciphy\data_utils\datasets\Plant_GenomeDownSizing_tree.nwk" />
+    <Content Include="sciphy\data_utils\datasets\Primates-Meade.trees" />
+    <Content Include="sciphy\data_utils\datasets\Primates-Meade.txt" />
+    <Content Include="sciphy\data_utils\datasets\Primates.trees" />
+    <Content Include="sciphy\data_utils\datasets\Primates.txt" />
+    <Content Include="sciphy\data_utils\datasets\SC2_282_TravelHistory.csv" />
+    <Content Include="sciphy\data_utils\datasets\SC2_282_TravelHistory.MCC.tre" />
+    <Content Include="sciphy\data_utils\datasets\SED-GeoData.txt" />
+    <Content Include="sciphy\data_utils\datasets\SED-M1P-CV2.trees" />
+    <Content Include="sciphy\data_utils\datasets\ToyTree.tre" />
+    <Content Include="sciphy\data_utils\datasets\ToyTreeData.tsv" />
+    <Content Include="sciphy\data_utils\datasets\whale-data-RostralBasin.txt" />
+    <Content Include="sciphy\data_utils\datasets\whale-Meade.txt" />
+    <Content Include="sciphy\data_utils\datasets\whales-Meade.trees" />
+    <Content Include="sciphy\data_utils\datasets\whales.trees" />
+    <Content Include="sciphy\data_utils\datasets\whale_data.txt" />
+    <Content Include="sciphy\data_utils\__pycache__\data.cpython-39.pyc" />
+    <Content Include="sciphy\data_utils\__pycache__\datasets.cpython-39.pyc" />
+    <Content Include="sciphy\data_utils\__pycache__\__init__.cpython-39.pyc" />
+    <Content Include="sciphy\metrics\__pycache__\diversification_rates.cpython-39.pyc" />
+    <Content Include="sciphy\metrics\__pycache__\tree_metrics.cpython-39.pyc" />
+    <Content Include="sciphy\metrics\__pycache__\__init__.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\binary_correlation.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\contrasts.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\contrasts_states.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\markov.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\markov_state.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\model.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\multistate.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\multistate_state.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\parameter.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\simulations.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\state.cpython-39.pyc" />
+    <Content Include="sciphy\models\__pycache__\__init__.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\BayesPasser.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\BayesPhylogeniesPasser.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\BayesTaitsPasser.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\bayestaits_passer.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\BayesTraitsModel.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\bayes_passer.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\bayes_phylogenies_passer.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\geo.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\geo_passer.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\MapFabricMerge.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\MapFabricPostProccessed.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\map_csv.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\map_fabric_master.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\map_fabric_post_proccessed.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\pass_bayestraits_model.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\var_rates_passer.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\VRPasser.cpython-39.pyc" />
+    <Content Include="sciphy\passers\__pycache__\__init__.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\consensus_tree.cpython-311.pyc" />
+    <Content Include="sciphy\__pycache__\consensus_tree.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\create_trees.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\geo_to_kml.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\mcc_tree.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\node.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\partition.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\pass_nexus.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\pass_phy_string.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\random_trees.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\simulate_tree.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\tree.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\trees.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\tree_from_sets.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\utils.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\vcv.cpython-39.pyc" />
+    <Content Include="sciphy\__pycache__\__init__.cpython-311.pyc" />
+    <Content Include="sciphy\__pycache__\__init__.cpython-39.pyc" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
