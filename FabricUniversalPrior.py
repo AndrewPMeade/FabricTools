@@ -5,6 +5,7 @@ import sciphy.models
 import scipy.stats as stats
 import pandas as pd
 import importlib.resources
+import numpy as np
 
 # pyinstaller --onefile --hidden-import pandas._libs FabricPostProcessor.py
 
@@ -70,4 +71,4 @@ print("weibull", sum(lh), scale, shape, sep='\t')
 
 shape, _, scale =stats.lognorm.fit(pred_beta, floc=0)
 lh = stats.lognorm.logpdf(pred_beta, shape, loc=0, scale=scale)
-print("lognorm", sum(lh), scale, shape, sep='\t')
+print("lognorm", sum(lh), np.log(scale), shape, sep='\t')

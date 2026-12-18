@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>d695e9f6-f454-41c7-9761-4166cdeaff90</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>PruneToUniqueData.py</StartupFile>
+    <StartupFile>FabricUniversalPrior.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
